@@ -1,0 +1,37 @@
+/* Sabr ka Phal: clean theme. Use in place of the other themes */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root,:root:not([data-theme="light"]){--bg:#f7f8f7;--card:#fff;--ink:#1c2420;--mute:#5f6b65;--field:#fff;--track:#e2e7e4;--btn:#23734f;--on:#fff;--warm:#23734f;--gold:#b7791f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121614;--card:#1b211e;--ink:#eef2ef;--mute:#a3b0a9;--field:#121614;--track:#2f3833;--btn:#5fc493;--on:#0d1a13;--warm:#5fc493;--gold:#e0a94a;color-scheme:dark}}
+
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);max-width:860px;font-size:.95rem}
+h1,h2,h3,.sec h2 small,.g b{font-family:Inter,system-ui,sans-serif;font-weight:600}
+h1{font-size:1.5rem;letter-spacing:-.3px}
+h2,.sec h2{font-size:1.1rem}
+header{border-bottom:1px solid var(--track);padding-bottom:14px}
+
+.stage,.form,.join,#cal,#pad,#basket,#today,#backup,.g{background:var(--card);border:1px solid var(--track);border-radius:12px;box-shadow:none}
+#basket,#today,#backup{padding:16px}
+body #cal,body #pad{border:1px solid var(--track);border-radius:12px;box-shadow:none}
+
+button,input,select,textarea,body #pad textarea{border-radius:8px;border:1px solid var(--track)}
+button{background:var(--btn);color:var(--on);border-color:var(--btn);font-weight:500}
+button.bite{background:var(--btn)}
+button.ghost,button.danger,#tabs button,body #cal .days button{background:var(--card);color:var(--ink);border-color:var(--track)}
+button.danger{color:#c0392b}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--btn);outline-offset:2px}
+body #cal .days button{border-color:transparent}
+body #cal .days button.due{background:var(--btn);color:var(--on)}
+#tabs{border-top:1px solid var(--track)}
+body #tabs button.on{background:var(--btn);color:var(--on);border-color:var(--btn)}
+
+.cards{gap:10px}
+.g.sel{border:2px solid var(--btn)}
+.bar{height:6px}
+.bar i{background:var(--btn)}
+.proverb{background:none;border-left:2px solid var(--track);border-radius:0;font-style:normal;color:var(--mute)}
+
+/* calm fruit panel: no face, visitor, fireflies or sky colours */
+#cv{background:var(--bg) !important;border:0}
+#face,#bug,.fly,.drop{display:none !important}
+#cv canvas{animation:none !important}
